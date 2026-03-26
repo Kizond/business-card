@@ -1,0 +1,21 @@
+.body{
+margin:200px;
+fornt-family: verdana,Geneva,Tahoma,sans-serif;
+
+}
+
+.my_image{
+    width: 150px;
+}
+
+.card{
+    width: 400px;
+    margin: 0 auto;
+    display:flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #ddebf8;
+    colour: #2b2839;
+    padding: 20px;
+    border-bottom: 8px solid #2b2839;
+}
